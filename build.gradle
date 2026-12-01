@@ -34,7 +34,7 @@ dependencies {
     runtimeOnly 'org.postgresql:postgresql:42.7.15'
     testImplementation 'org.testcontainers:testcontainers-postgresql:2.0.5'
     testImplementation 'org.testcontainers:testcontainers:2.0.5'
-    testImplementation 'io.rest-assured:rest-assured:6.3.0'
+    testImplementation 'io.rest-assured:rest-assured:7.0.0'
 
     compileOnly 'org.projectlombok:lombok'
     developmentOnly 'org.springframework.boot:spring-boot-devtools'
